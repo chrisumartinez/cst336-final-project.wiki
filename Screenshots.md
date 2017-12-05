@@ -1,7 +1,7 @@
 # Screenshots
 
 ## Index
-![](https://imgur.com/GuOWEdV)
+![Link](https://imgur.com/GuOWEdV)
 
 ## User Page
 ![](https://imgur.com/HRsSePD)
