@@ -2,7 +2,7 @@
 
 + As a user, I should be able to view Records.
 
- + Sort By Artist, Genre, or Album Title.
+    + Sort By Artist, Genre, or Album Title.
  + View in a Table.
 
 # 2) User Story #2
