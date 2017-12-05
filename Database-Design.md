@@ -1,3 +1,3 @@
 # Design
 
-![](https://imgur.com/wobIzHh)
+![](https://imgur.com/wobIzHh.png)
