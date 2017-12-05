@@ -1,22 +1,22 @@
 # Screenshots
 
 ## Index
-![Link](https://imgur.com/GuOWEdV)
+![](https://imgur.com/GuOWEdV.png)
 
 ## User Page
-![](https://imgur.com/HRsSePD)
+![](https://imgur.com/HRsSePD.png)
 
 ## Admin Login
-![](https://imgur.com/7r6YECR)
+![](https://imgur.com/7r6YECR.png)
 
 ## Admin Landing Page
-![](https://imgur.com/s4CX3AP)
+![](https://imgur.com/s4CX3AP.png)
 
 ## Insert Info
-![](https://imgur.com/XPRbsQN)
+![](https://imgur.com/XPRbsQN.png)
 
 ## Generate Reports
-![](https://imgur.com/0I7a3sD)
+![](https://imgur.com/0I7a3sD.png)
 
 ## Update Info
-![](https://imgur.com/PSsZTps)
+![](https://imgur.com/PSsZTps.png)
